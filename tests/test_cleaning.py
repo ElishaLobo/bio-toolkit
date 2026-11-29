@@ -1,6 +1,6 @@
 import pytest
 
-from bio_toolkit.cleaning import clean_id, clean_ids, clean_sex
+from bio_toolkit.cleaning import clean_ids, clean_ids, clean_sex
 
 
 def test_clean_sex_other_value_is_unknown():
@@ -17,10 +17,10 @@ def test_clean_sex_question_mark_and_empty_are_unknown():
 
 
 def test_clean_sex_wrong_type_raises():
-    with pytest.raises(AttributeError):
+    with pytest.raises(TypeError):
         clean_sex(None)
 
 
-def test_clean_id_wrong_type_raises():
-    with pytest.raises(AttributeError):
-        clean_id(5)
+def test_clean_ids_wrong_type_raises():
+    with pytest.raises(TypeError):
+        clean_ids(5)
