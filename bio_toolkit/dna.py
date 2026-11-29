@@ -1,8 +1,10 @@
-def reverse_complement(dna):
-    rev = {"A": "T", "T": "A", "C": "G", "G": "C"}
+def reverse_complement(dna: str) -> str:
+    pairs = {"A": "T", "T": "A", "C": "G", "G": "C"}
     result = ""
-    for letter in dna:
-        result+= rev[letter]
+    for letter in dna.upper():
+        if letter not in pairs:
+            raise ValueError("invalid DNA sequence")
+        result += pairs[letter]
     return result[::-1]
 
 def gc_content(dna):
