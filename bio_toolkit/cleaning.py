@@ -1,4 +1,4 @@
-def clean_ids(ids):
+def clean_ids(ids: str)->list[str]:
     result = []
     for raw in ids:
         cleaned = raw.strip().upper()
@@ -6,7 +6,7 @@ def clean_ids(ids):
             result.append(cleaned)
     return result
 
-def clean_sex(raw):
+def clean_sex(raw: str) -> str:
     sex_map = {
         "f": "F",
         "female": "F",
