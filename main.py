@@ -1,4 +1,4 @@
-from bio_toolkit import reverse_complement, gc_content
+from bio_toolkit import gc_content, reverse_complement
 
 seq = "ATGCGTAC"
 print("Reverse complement:", reverse_complement(seq))
