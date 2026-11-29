@@ -1,0 +1,22 @@
+def reverse_complement(dna):
+    rev = {"A": "T", "T": "A", "C": "G", "G": "C"}
+    result = ""
+    for letter in dna:
+        result+= rev[letter]
+    return result[::-1]
+
+def gc_content(dna):
+    dna= dna.upper()
+    if len(dna)==0:
+        raise ValueError ("Empty sequence")
+    count=0
+    for l in dna:
+        if l in "GC":
+            count += 1
+    return round((count / len(dna)) * 100, 1)
+
+def split_codons(dna):
+    x = []
+    for i in range(0, len(dna) - len(dna) % 3, 3): # learn this formula for stop: len(dna) - len(dna) % 3
+        x.append(dna[i:i + 3])
+    return x
