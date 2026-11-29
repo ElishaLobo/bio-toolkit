@@ -20,3 +20,6 @@ def test_gc_content_empty_raises():
 @pytest.mark.parametrize("seq, expected", [("ATGC", 50.0), ("AAAA", 0.0), ("GGCC", 100.0)])
 def test_gc_content(seq, expected):
     assert gc_content(seq) == expected
+
+def test_split_codons_short_returns_empty():
+    assert split_codons("AT") == []

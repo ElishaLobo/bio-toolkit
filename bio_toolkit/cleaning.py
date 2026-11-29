@@ -1,3 +1,6 @@
+def clean_id(raw: str) -> str:
+    return raw.strip().upper()
+
 def clean_ids(ids: list[str])->list[str]:
     result = []
     for raw in ids:
