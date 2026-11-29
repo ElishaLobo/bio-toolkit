@@ -1,6 +1,6 @@
 import pytest
 
-from bio_toolkit.cleaning import clean_ids, clean_ids, clean_sex
+from bio_toolkit.cleaning import clean_ids, clean_sex
 
 
 def test_clean_sex_other_value_is_unknown():

@@ -1,14 +1,13 @@
 import pytest
-from bio_toolkit import reverse_complement, gc_content
+
+from bio_toolkit import gc_content, reverse_complement
+
 
 def test_reverse_complement_basic():
     assert reverse_complement("ATGC") == "GCAT"
 
 def test_reverse_complement_lowercase():
     assert reverse_complement("atgc") == "GCAT"
-
-def test_reverse_complement_basic():
-    assert reverse_complement("ATGC") == "GCAT"
 
 def test_reverse_complement_invalid_letters_raise():
     with pytest.raises(ValueError):

@@ -1,2 +1,10 @@
-from .dna import reverse_complement, gc_content , split_codons
-from .cleaning import clean_ids , clean_sex
+from .cleaning import clean_ids, clean_sex
+from .dna import gc_content, reverse_complement, split_codons
+
+__all__ = [
+    "clean_ids",
+    "clean_sex",
+    "gc_content",
+    "reverse_complement",
+    "split_codons",
+]
