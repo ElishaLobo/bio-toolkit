@@ -1,6 +1,6 @@
 import pytest
 
-from bio_toolkit import gc_content, reverse_complement
+from bio_toolkit import gc_content, reverse_complement, split_codons
 
 
 def test_reverse_complement_basic():
