@@ -27,3 +27,6 @@ def test_clean_ids_wrong_type_raises():
         
 def test_clean_sex_handles_spaces_and_case():
     assert clean_sex("  FEMALE ") == "F"
+
+def test_clean_ids_empty_list():
+    assert clean_ids([]) == []

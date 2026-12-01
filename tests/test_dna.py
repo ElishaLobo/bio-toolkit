@@ -23,3 +23,4 @@ def test_gc_content(seq, expected):
 
 def test_split_codons_short_returns_empty():
     assert split_codons("AT") == []
+

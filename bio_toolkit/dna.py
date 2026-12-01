@@ -1,9 +1,11 @@
 def reverse_complement(dna: str) -> str:
     pairs = {"A": "T", "T": "A", "C": "G", "G": "C"}
     result = ""
+
     for letter in dna.upper():
         if letter not in pairs:
             raise ValueError("invalid DNA sequence")
+            
         result += pairs[letter]
     return result[::-1]
 
