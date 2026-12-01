@@ -24,3 +24,6 @@ def test_clean_sex_wrong_type_raises():
 def test_clean_ids_wrong_type_raises():
     with pytest.raises(TypeError):
         clean_ids(5)
+        
+def test_clean_sex_handles_spaces_and_case():
+    assert clean_sex("  FEMALE ") == "F"
